@@ -1,0 +1,272 @@
+________________________________________________________
+PROYECTO #2 : RESISTENCIA DE HOJA POR TECNICA DE 4 PUNTAS COLINEAL
+Integrantes del equipo:
+Julio Andres Torres Cota
+Angel Alejandro Saucedo Garcia
+Israel Reyes Otero
+Rafael Fernando Carpizo Corrales
+________________________________________________________
+--- Lectura #0 --------------------
+Saltando linea #0 (VDIFF fuera de rango)
+VDIFF = 0.000429917 V
+--- Lectura #1 --------------------
+Saltando linea #1 (VDIFF fuera de rango)
+VDIFF = 0.000660166 V
+--- Lectura #2 --------------------
+Saltando linea #2 (VDIFF fuera de rango)
+VDIFF = 0.0007803 V
+--- Lectura #3 --------------------
+Saltando linea #3 (VDIFF fuera de rango)
+VDIFF = 0.0009806 V
+--- Lectura #4 --------------------
+Saltando linea #4 (VDIFF fuera de rango)
+VDIFF = 0.0011608 V
+--- Lectura #5 --------------------
+Saltando linea #5 (VDIFF fuera de rango)
+VDIFF = 0.0012911 V
+--- Lectura #6 --------------------
+Saltando linea #6 (VDIFF fuera de rango)
+VDIFF = 0.0014713 V
+--- Lectura #7 --------------------
+Saltando linea #7 (VDIFF fuera de rango)
+VDIFF = 0.0015515 V
+--- Lectura #8 --------------------
+Saltando linea #8 (VDIFF fuera de rango)
+VDIFF = 0.0017918 V
+--- Lectura #9 --------------------
+Saltando linea #9 (VDIFF fuera de rango)
+VDIFF = 0.001882 V
+--- Lectura #10 --------------------
+Saltando linea #10 (VDIFF fuera de rango)
+VDIFF = 0.0020323 V
+--- Lectura #11 --------------------
+Saltando linea #11 (VDIFF fuera de rango)
+VDIFF = 0.0023027 V
+--- Lectura #12 --------------------
+Saltando linea #12 (VDIFF fuera de rango)
+VDIFF = 0.0023128 V
+--- Lectura #13 --------------------
+Saltando linea #13 (VDIFF fuera de rango)
+VDIFF = 0.0025431 V
+--- Lectura #14 --------------------
+Saltando linea #14 (VDIFF fuera de rango)
+VDIFF = 0.0028535 V
+--- Lectura #15 --------------------
+Saltando linea #15 (VDIFF fuera de rango)
+VDIFF = 0.0028737 V
+--- Lectura #16 --------------------
+Saltando linea #16 (VDIFF fuera de rango)
+VDIFF = 0.0030239 V
+--- Lectura #17 --------------------
+Saltando linea #17 (VDIFF fuera de rango)
+VDIFF = 0.0031841 V
+--- Lectura #18 --------------------
+Saltando linea #18 (VDIFF fuera de rango)
+VDIFF = 0.0033343 V
+--- Lectura #19 --------------------
+Saltando linea #19 (VDIFF fuera de rango)
+VDIFF = 0.0033845 V
+--- Lectura #20 --------------------
+Saltando linea #20 (VDIFF fuera de rango)
+VDIFF = 0.0036349 V
+--- Lectura #21 --------------------
+Saltando linea #21 (VDIFF fuera de rango)
+VDIFF = 0.0037351 V
+--- Lectura #22 --------------------
+Saltando linea #22 (VDIFF fuera de rango)
+VDIFF = 0.0038553 V
+--- Lectura #23 --------------------
+Saltando linea #23 (VDIFF fuera de rango)
+VDIFF = 0.0041456 V
+--- Lectura #24 --------------------
+Saltando linea #24 (VDIFF fuera de rango)
+VDIFF = 0.0041657 V
+--- Lectura #25 --------------------
+Saltando linea #25 (VDIFF fuera de rango)
+VDIFF = 0.0044461 V
+--- Lectura #26 --------------------
+Saltando linea #26 (VDIFF fuera de rango)
+VDIFF = 0.0046364 V
+--- Lectura #27 --------------------
+Saltando linea #27 (VDIFF fuera de rango)
+VDIFF = 0.0047466 V
+--- Lectura #28 --------------------
+Saltando linea #28 (VDIFF fuera de rango)
+VDIFF = 0.0048769 V
+--- Lectura #29 --------------------
+Saltando linea #29 (VDIFF fuera de rango)
+VDIFF = 0.0051171 V
+--- Lectura #30 --------------------
+Saltando linea #30 (VDIFF fuera de rango)
+VDIFF = 0.0052474 V
+--- Lectura #31 --------------------
+Saltando linea #31 (VDIFF fuera de rango)
+VDIFF = 0.0054778 V
+--- Lectura #32 --------------------
+Saltando linea #32 (VDIFF fuera de rango)
+VDIFF = 0.005548 V
+--- Lectura #33 --------------------
+Saltando linea #33 (VDIFF fuera de rango)
+VDIFF = 0.0056381 V
+--- Lectura #34 --------------------
+Saltando linea #34 (VDIFF fuera de rango)
+VDIFF = 0.0059084 V
+--- Lectura #35 --------------------
+Saltando linea #35 (VDIFF fuera de rango)
+VDIFF = 0.0060287 V
+--- Lectura #36 --------------------
+Saltando linea #36 (VDIFF fuera de rango)
+VDIFF = 0.0062089 V
+--- Lectura #37 --------------------
+Saltando linea #37 (VDIFF fuera de rango)
+VDIFF = 0.0063692 V
+--- Lectura #38 --------------------
+Saltando linea #38 (VDIFF fuera de rango)
+VDIFF = 0.0064693 V
+--- Lectura #39 --------------------
+Saltando linea #39 (VDIFF fuera de rango)
+VDIFF = 0.0067597 V
+--- Lectura #40 --------------------
+Saltando linea #40 (VDIFF fuera de rango)
+VDIFF = 0.0069 V
+--- Lectura #41 --------------------
+Saltando linea #41 (VDIFF fuera de rango)
+VDIFF = 0.0070803 V
+--- Lectura #42 --------------------
+Saltando linea #42 (VDIFF fuera de rango)
+VDIFF = 0.0072004 V
+--- Lectura #43 --------------------
+Saltando linea #43 (VDIFF fuera de rango)
+VDIFF = 0.0073807 V
+--- Lectura #44 --------------------
+Saltando linea #44 (VDIFF fuera de rango)
+VDIFF = 0.007561 V
+--- Lectura #45 --------------------
+Saltando linea #45 (VDIFF fuera de rango)
+VDIFF = 0.0077212 V
+--- Lectura #46 --------------------
+Saltando linea #46 (VDIFF fuera de rango)
+VDIFF = 0.0078614 V
+--- Lectura #47 --------------------
+Saltando linea #47 (VDIFF fuera de rango)
+VDIFF = 0.0080117 V
+--- Lectura #48 --------------------
+Saltando linea #48 (VDIFF fuera de rango)
+VDIFF = 0.0081922 V
+--- Lectura #49 --------------------
+Saltando linea #49 (VDIFF fuera de rango)
+VDIFF = 0.0083024 V
+--- Lectura #50 --------------------
+Saltando linea #50 (VDIFF fuera de rango)
+VDIFF = 0.0084928 V
+--- Lectura #51 --------------------
+Saltando linea #51 (VDIFF fuera de rango)
+VDIFF = 0.008663 V
+--- Lectura #52 --------------------
+Saltando linea #52 (VDIFF fuera de rango)
+VDIFF = 0.0088032 V
+--- Lectura #53 --------------------
+Saltando linea #53 (VDIFF fuera de rango)
+VDIFF = 0.0088934 V
+--- Lectura #54 --------------------
+Voltaje de entrada = 0.139445 V
+Corriente de entrada = 5.5e-05 A
+Voltaje de rama 2 = 0.0851746 V
+Voltaje en rama 3 = 0.0761209 V
+VDIFF = 0.0090537 V
+Resistencia de hoja : 746.084Ohms
+--- Lectura #55 --------------------
+Voltaje de entrada = 0.141611 V
+Corriente de entrada = 5.6e-05 A
+Voltaje de rama 2 = 0.0864558 V
+Voltaje en rama 3 = 0.0771819 V
+VDIFF = 0.0092739 V
+Resistencia de hoja : 750.583Ohms
+--- Lectura #56 --------------------
+Voltaje de entrada = 0.143817 V
+Corriente de entrada = 5.7e-05 A
+Voltaje de rama 2 = 0.0876871 V
+Voltaje en rama 3 = 0.0782829 V
+VDIFF = 0.0094042 V
+Resistencia de hoja : 747.776Ohms
+--- Lectura #57 --------------------
+Voltaje de entrada = 0.146468 V
+Corriente de entrada = 5.8e-05 A
+Voltaje de rama 2 = 0.0893988 V
+Voltaje en rama 3 = 0.0797943 V
+VDIFF = 0.0096045 V
+Resistencia de hoja : 750.535Ohms
+--- Lectura #58 --------------------
+Voltaje de entrada = 0.149831 V
+Corriente de entrada = 5.9e-05 A
+Voltaje de rama 2 = 0.0918012 V
+Voltaje en rama 3 = 0.0820164 V
+VDIFF = 0.0097848 V
+Resistencia de hoja : 751.665Ohms
+--- Lectura #59 --------------------
+Voltaje de entrada = 0.154114 V
+Corriente de entrada = 6e-05 A
+Voltaje de rama 2 = 0.0951745 V
+Voltaje en rama 3 = 0.0852293 V
+VDIFF = 0.0099452 V
+Resistencia de hoja : 751.254Ohms
+--- Lectura #60 --------------------
+Voltaje de entrada = 0.156717 V
+Corriente de entrada = 6.1e-05 A
+Voltaje de rama 2 = 0.0967961 V
+Voltaje en rama 3 = 0.0867507 V
+VDIFF = 0.0100454 V
+Resistencia de hoja : 746.383Ohms
+--- Lectura #61 --------------------
+Voltaje de entrada = 0.158736 V
+Corriente de entrada = 6.2e-05 A
+Voltaje de rama 2 = 0.0978272 V
+Voltaje en rama 3 = 0.0876015 V
+VDIFF = 0.0102257 V
+Resistencia de hoja : 747.525Ohms
+--- Lectura #62 --------------------
+Voltaje de entrada = 0.161786 V
+Corriente de entrada = 6.3e-05 A
+Voltaje de rama 2 = 0.0999893 V
+Voltaje en rama 3 = 0.0895634 V
+VDIFF = 0.0104259 V
+Resistencia de hoja : 750.062Ohms
+--- Lectura #63 --------------------
+Voltaje de entrada = 0.165038 V
+Corriente de entrada = 6.4e-05 A
+Voltaje de rama 2 = 0.102252 V
+Voltaje en rama 3 = 0.0916853 V
+VDIFF = 0.0105663 V
+Resistencia de hoja : 748.286Ohms
+--- Lectura #64 --------------------
+Voltaje de entrada = 0.167998 V
+Corriente de entrada = 6.5e-05 A
+Voltaje de rama 2 = 0.104364 V
+Voltaje en rama 3 = 0.0936071 V
+VDIFF = 0.0107566 V
+Resistencia de hoja : 750.043Ohms
+--- Lectura #65 --------------------
+Voltaje de entrada = 0.169825 V
+Corriente de entrada = 6.6e-05 A
+Voltaje de rama 2 = 0.105224 V
+Voltaje en rama 3 = 0.0942877 V
+VDIFF = 0.0109368 V
+Resistencia de hoja : 751.053Ohms
+--- Lectura #66 --------------------
+Saltando linea #66 (VDIFF fuera de rango)
+VDIFF = 0.011067 V
+--- Lectura #67 --------------------
+Saltando linea #67 (VDIFF fuera de rango)
+VDIFF = 0.0111373 V
+--- Lectura #68 --------------------
+Saltando linea #68 (VDIFF fuera de rango)
+VDIFF = 0.0113176 V
+--- Lectura #69 --------------------
+Saltando linea #69 (VDIFF fuera de rango)
+VDIFF = 0.0115177 V
+--- Lectura #70 --------------------
+Saltando linea #70 (VDIFF fuera de rango)
+VDIFF = 0.0116379 V
+--- Lectura #71 --------------------
+Saltando linea #71 (VDIFF fuera de rango)
+VDIFF = 0.0117981 V
